@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calculator</title>
+    <link rel="stylesheet" href="./style.css" />
+    <!-- <link rel="stylesheet" href="../dist/output.css"> -->
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <div class="parent">
+          <input type="text" class="input-part" placeholder="0" autofocus />
+          <section class="calculator">
+            <button class="calc_btn_number" onclick="userNum(7)">7</button>
+            <button class="calc_btn_number" onclick="userNum(8)">8</button>
+            <button class="calc_btn_number" onclick="userNum(9)">9</button>
+            <button class="calc_btn_operator" onclick="userOperator('+')">
+              +
+            </button>
+            <button class="calc_btn_number" onclick="userNum(4)">4</button>
+            <button class="calc_btn_number" onclick="userNum(5)">5</button>
+            <button class="calc_btn_number" onclick="userNum(6)">6</button>
+            <button class="calc_btn_operator" onclick="userOperator('-')">
+              -
+            </button>
+            <button class="calc_btn_number" onclick="userNum(1)">1</button>
+            <button class="calc_btn_number" onclick="userNum(2)">2</button>
+            <button class="calc_btn_number" onclick="userNum(3)">3</button>
+            <button class="calc_btn_operator" onclick="userOperator('/')">
+              /
+            </button>
+            <button class="reset" onclick="resetAll()">reset</button>
+            <button class="calc_btn_number" onclick="userNum(0)">0</button>
+            <button class="calc_btn_number" onclick="userNum('.')">.</button>
+            <button class="calc_btn_operator" onclick="userOperator('*')">
+              *
+            </button>
+            <button class="calc_btn equalbtn" onclick="equal()">=</button>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

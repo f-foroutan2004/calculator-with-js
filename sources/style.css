@@ -1,0 +1,75 @@
+@import "tailwindcss";
+*{
+    margin: 0;
+}
+body{
+    background-color: #080710;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    height: 100vh;
+    max-width: 50%;
+}
+.parent{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.input-part{
+    font-size: x-large;
+    padding: 2rem;
+    outline: none;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+.input-part::placeholder{
+    font-size: x-larg;
+}
+.calculator{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+}
+.calc_btn_number, .calc_btn_operator, .calc_btn, .reset{
+    background-color: rgba(255, 255, 255, 0.13);
+    backdrop-filter: blur(10px);
+    color: white;
+    min-width: 24%;
+    font-size: xx-large;
+    padding: 10px;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+.calc_btn_operator{
+    background-color: white;
+    color: #FF6D00;
+    min-width: 24%;
+    font-size: xx-large;
+    padding: 10px;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+.calc_btn{
+    background-color: #FF6D00;
+}
+.reset{
+    background-color: #2196F3;
+}
+.equalbtn{
+    width: 100%;
+    margin-top: 20px;
+}
